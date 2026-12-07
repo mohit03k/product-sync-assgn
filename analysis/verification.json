@@ -1,0 +1,20 @@
+{
+  "checkedCells": 11439,
+  "changedCells": [
+    "Products!G89",
+    "Products!E517",
+    "Products!F517",
+    "Products!G517",
+    "Products!G522",
+    "Products!E527",
+    "Products!G527"
+  ],
+  "unchangedArchiveParts": 10,
+  "verifiedReports": [
+    "update_report.xlsx",
+    "ambiguous_matches.xlsx",
+    "unmatched_products.xlsx",
+    "invalid_records.xlsx"
+  ],
+  "originalHashesUnchanged": true
+}

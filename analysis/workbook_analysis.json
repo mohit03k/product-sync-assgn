@@ -1,0 +1,3201 @@
+{
+  "profiles": [
+    {
+      "sha256": "d64c1f3e4852119968ab7f14498a76d355ac279852916fce42055469f24a9880",
+      "format": "xlsx",
+      "sheets": [
+        "Products"
+      ],
+      "selectedSheet": "Products",
+      "range": "A1:N818",
+      "dataRows": 814,
+      "emptyRows": 3,
+      "headerRow": 1,
+      "columns": [
+        {
+          "column": "A",
+          "header": "product_id",
+          "missing": 0,
+          "types": {
+            "s": 797,
+            "n": 17,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 804
+        },
+        {
+          "column": "B",
+          "header": "parent_product_name",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 516
+        },
+        {
+          "column": "C",
+          "header": "child_product_name",
+          "missing": 84,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 221
+        },
+        {
+          "column": "D",
+          "header": "item_code",
+          "missing": 0,
+          "types": {
+            "s": 786,
+            "n": 28,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 813
+        },
+        {
+          "column": "E",
+          "header": "price",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 814,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 207
+        },
+        {
+          "column": "F",
+          "header": "mrp_price",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 814,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 157
+        },
+        {
+          "column": "G",
+          "header": "stock",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 814,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 111
+        },
+        {
+          "column": "H",
+          "header": "quantity",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 814,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 40
+        },
+        {
+          "column": "I",
+          "header": "unit",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 8
+        },
+        {
+          "column": "J",
+          "header": "type",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 2
+        },
+        {
+          "column": "K",
+          "header": "Category",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 15
+        },
+        {
+          "column": "L",
+          "header": "Sub-category",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 33
+        },
+        {
+          "column": "M",
+          "header": "Brand",
+          "missing": 1,
+          "types": {
+            "s": 813,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 3
+        },
+        {
+          "column": "N",
+          "header": "Status",
+          "missing": 0,
+          "types": {
+            "s": 814,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 1
+        }
+      ],
+      "units": [
+        "ml",
+        "ltr",
+        "gm",
+        "kg",
+        "Piece",
+        "Bundle",
+        "Punnet",
+        "250gm"
+      ],
+      "formulas": [],
+      "duplicateProductIds": [
+        {
+          "value": "MTg=",
+          "rows": [
+            25,
+            35
+          ]
+        },
+        {
+          "value": "Mjg3",
+          "rows": [
+            154,
+            253
+          ]
+        },
+        {
+          "value": "MTAyMg==",
+          "rows": [
+            438,
+            776
+          ]
+        },
+        {
+          "value": "MTAyOQ==",
+          "rows": [
+            442,
+            781
+          ]
+        },
+        {
+          "value": "MTAzNA==",
+          "rows": [
+            445,
+            786
+          ]
+        },
+        {
+          "value": "MTA0Mw==",
+          "rows": [
+            452,
+            788
+          ]
+        },
+        {
+          "value": "MTA0Nw==",
+          "rows": [
+            455,
+            790
+          ]
+        },
+        {
+          "value": "MTA0OA==",
+          "rows": [
+            456,
+            791
+          ]
+        },
+        {
+          "value": "MTA1MA==",
+          "rows": [
+            458,
+            793
+          ]
+        },
+        {
+          "value": "MTA2NA==",
+          "rows": [
+            468,
+            811
+          ]
+        }
+      ],
+      "duplicateSkus": [
+        {
+          "value": "SUDH1750253007448",
+          "rows": [
+            616,
+            617
+          ]
+        }
+      ],
+      "duplicateNames": [
+        {
+          "value": "desi cow fresh a2 milk द स ग य द ध",
+          "rows": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "value": "a2 paneer traditional",
+          "rows": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "value": "millet flours unpolished natural millets",
+          "rows": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "value": "millets",
+          "rows": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "value": "flame grapes seedless zero residue",
+          "rows": [
+            37,
+            38,
+            39,
+            593,
+            594
+          ]
+        },
+        {
+          "value": "crimson grapes seedless natural",
+          "rows": [
+            42,
+            43
+          ]
+        },
+        {
+          "value": "grapes seedless natural super sonaka",
+          "rows": [
+            45,
+            46
+          ]
+        },
+        {
+          "value": "hapus alphanso mango devgad 31st march onwards natural",
+          "rows": [
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "value": "chana daal natural",
+          "rows": [
+            56,
+            57,
+            428
+          ]
+        },
+        {
+          "value": "ghee desi a2 bilona",
+          "rows": [
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "value": "set a2 curd dahi in glass jar",
+          "rows": [
+            64,
+            65
+          ]
+        },
+        {
+          "value": "rose apple panneer natural",
+          "rows": [
+            68,
+            69
+          ]
+        },
+        {
+          "value": "jau barley atta natural",
+          "rows": [
+            72,
+            73,
+            74
+          ]
+        },
+        {
+          "value": "badami mango natural rs 799 5000g",
+          "rows": [
+            75,
+            76
+          ]
+        },
+        {
+          "value": "dry chilli guntur natural sun dried",
+          "rows": [
+            81,
+            82,
+            83
+          ]
+        },
+        {
+          "value": "bansi kudarat desi wheat dalia",
+          "rows": [
+            84,
+            85
+          ]
+        },
+        {
+          "value": "chaunsa mango varanasi",
+          "rows": [
+            87,
+            88
+          ]
+        },
+        {
+          "value": "vermicompost",
+          "rows": [
+            90,
+            91,
+            92,
+            93
+          ]
+        },
+        {
+          "value": "black mustard oil wooden cold pressed",
+          "rows": [
+            95,
+            96,
+            97
+          ]
+        },
+        {
+          "value": "mustard seed natural",
+          "rows": [
+            98,
+            99,
+            449
+          ]
+        },
+        {
+          "value": "desi jaggery bucket native sugarcane natural",
+          "rows": [
+            100,
+            439,
+            440
+          ]
+        },
+        {
+          "value": "red pumpkin kaddu bhopla natural",
+          "rows": [
+            108,
+            109,
+            110
+          ]
+        },
+        {
+          "value": "panchagavya diya deep desi cow based 2 inch",
+          "rows": [
+            111,
+            112,
+            113
+          ]
+        },
+        {
+          "value": "bottle gourd lauki desi native natural",
+          "rows": [
+            114,
+            115
+          ]
+        },
+        {
+          "value": "a2 mozzarella cheese eropean style traditionally made",
+          "rows": [
+            125,
+            126
+          ]
+        },
+        {
+          "value": "a2 buttermilk bilona vedic method",
+          "rows": [
+            129,
+            130,
+            131
+          ]
+        },
+        {
+          "value": "guava g vilas naturally grown",
+          "rows": [
+            132,
+            133
+          ]
+        },
+        {
+          "value": "jaggery powder agnihotra homa organic",
+          "rows": [
+            135,
+            577,
+            578
+          ]
+        },
+        {
+          "value": "jaggery granules agnihotra homa organic",
+          "rows": [
+            136,
+            764,
+            765
+          ]
+        },
+        {
+          "value": "thompson seedless grapes zero residue certified",
+          "rows": [
+            139,
+            140
+          ]
+        },
+        {
+          "value": "gajvili rice natural",
+          "rows": [
+            146,
+            147
+          ]
+        },
+        {
+          "value": "malda from west bengal discounted",
+          "rows": [
+            151,
+            152,
+            153
+          ]
+        },
+        {
+          "value": "mallika mango natural 699 rs 5000g",
+          "rows": [
+            154,
+            155,
+            156
+          ]
+        },
+        {
+          "value": "desahri mango organic delivery 19 to 22 june",
+          "rows": [
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        {
+          "value": "wheat gehun khapli emmer natural low gluten",
+          "rows": [
+            161,
+            162,
+            163
+          ]
+        },
+        {
+          "value": "jayfal nutmeg freshly sun dried natural",
+          "rows": [
+            166,
+            480
+          ]
+        },
+        {
+          "value": "single desi cow fresh a2 milk एक द श ग य क द ध",
+          "rows": [
+            167,
+            168,
+            169,
+            170,
+            171
+          ]
+        },
+        {
+          "value": "black pepper क ल म र च",
+          "rows": [
+            174,
+            446
+          ]
+        },
+        {
+          "value": "cardamom इल इच",
+          "rows": [
+            175,
+            454
+          ]
+        },
+        {
+          "value": "rajapuri bananas desi naturally grown naturally ripen",
+          "rows": [
+            178,
+            179
+          ]
+        },
+        {
+          "value": "desi native tomatoes",
+          "rows": [
+            183,
+            184,
+            185,
+            186
+          ]
+        },
+        {
+          "value": "chilli powder guntur byadagi c4 natural",
+          "rows": [
+            188,
+            189,
+            190,
+            191
+          ]
+        },
+        {
+          "value": "a2 milk barfi",
+          "rows": [
+            196,
+            197
+          ]
+        },
+        {
+          "value": "salem sanna unpolished rice natural",
+          "rows": [
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "value": "rnr 40 polished rice natural",
+          "rows": [
+            208,
+            209,
+            210
+          ]
+        },
+        {
+          "value": "sudh desi stainless steel container with measurement marking",
+          "rows": [
+            211,
+            212,
+            213
+          ]
+        },
+        {
+          "value": "desi carrot homa certified organic",
+          "rows": [
+            215,
+            216
+          ]
+        },
+        {
+          "value": "cocopeat soil conditioner",
+          "rows": [
+            223,
+            224,
+            225,
+            226
+          ]
+        },
+        {
+          "value": "desi black chana natural",
+          "rows": [
+            228,
+            430,
+            431
+          ]
+        },
+        {
+          "value": "cowpea black eye bean natural alasande kalu",
+          "rows": [
+            229,
+            230
+          ]
+        },
+        {
+          "value": "toor arhar daal hand pounded natural",
+          "rows": [
+            231,
+            232
+          ]
+        },
+        {
+          "value": "a2 milkcake rs30 refund on glass jar return",
+          "rows": [
+            233,
+            234
+          ]
+        },
+        {
+          "value": "jeera cumin seed ज र",
+          "rows": [
+            235,
+            448
+          ]
+        },
+        {
+          "value": "methi fenugreek seed म थ",
+          "rows": [
+            236,
+            453
+          ]
+        },
+        {
+          "value": "til sesame seed unpolished",
+          "rows": [
+            237,
+            450,
+            451,
+            719
+          ]
+        },
+        {
+          "value": "kabuli chana natural",
+          "rows": [
+            238,
+            432,
+            433
+          ]
+        },
+        {
+          "value": "a2 size mango baiganapalle natural copy",
+          "rows": [
+            240,
+            241,
+            242
+          ]
+        },
+        {
+          "value": "dasahri mango from sarjapur rs 799 5000g",
+          "rows": [
+            245,
+            246,
+            247
+          ]
+        },
+        {
+          "value": "sattu roasted chana flour natural",
+          "rows": [
+            249,
+            489,
+            490,
+            491
+          ]
+        },
+        {
+          "value": "raspuri mangoes natural",
+          "rows": [
+            251,
+            252
+          ]
+        },
+        {
+          "value": "bird nest coconut shell and coir",
+          "rows": [
+            256,
+            257,
+            258
+          ]
+        },
+        {
+          "value": "desi mangoes naturally grrown",
+          "rows": [
+            262,
+            263
+          ]
+        },
+        {
+          "value": "acacia flora honey farm",
+          "rows": [
+            268,
+            269,
+            270
+          ]
+        },
+        {
+          "value": "coriander dhaniya powder lightly roasted",
+          "rows": [
+            272,
+            447
+          ]
+        },
+        {
+          "value": "masala a2 buttermilk bilona vedic method",
+          "rows": [
+            274,
+            275,
+            771,
+            772,
+            773,
+            774
+          ]
+        },
+        {
+          "value": "snack cucumber natural from ooty",
+          "rows": [
+            282,
+            283
+          ]
+        },
+        {
+          "value": "buffalo milk set curd dahi refund on glass jar return",
+          "rows": [
+            284,
+            285
+          ]
+        },
+        {
+          "value": "kismis raisin flame grapes natural",
+          "rows": [
+            287,
+            456,
+            457,
+            458
+          ]
+        },
+        {
+          "value": "english cucumber natural mon thur",
+          "rows": [
+            288,
+            289
+          ]
+        },
+        {
+          "value": "white cucumber natural",
+          "rows": [
+            290,
+            291
+          ]
+        },
+        {
+          "value": "fresh groundnut natural with shell tue fri",
+          "rows": [
+            292,
+            293
+          ]
+        },
+        {
+          "value": "moringa powder drumstick leaves powder natural",
+          "rows": [
+            295,
+            296,
+            475
+          ]
+        },
+        {
+          "value": "ber fruit indian jujube natural",
+          "rows": [
+            297,
+            298
+          ]
+        },
+        {
+          "value": "grapefruit natural",
+          "rows": [
+            299,
+            300
+          ]
+        },
+        {
+          "value": "atta wheat flour sharbati natural",
+          "rows": [
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "value": "katarni chura poha from bhagalpur",
+          "rows": [
+            306,
+            710
+          ]
+        },
+        {
+          "value": "masoor daal natural",
+          "rows": [
+            310,
+            424,
+            425
+          ]
+        },
+        {
+          "value": "green grapes natural",
+          "rows": [
+            312,
+            313
+          ]
+        },
+        {
+          "value": "misri kand from bihar",
+          "rows": [
+            316,
+            317
+          ]
+        },
+        {
+          "value": "multi flora honey",
+          "rows": [
+            318,
+            319,
+            320
+          ]
+        },
+        {
+          "value": "raw honey lychee farm",
+          "rows": [
+            321,
+            322,
+            323
+          ]
+        },
+        {
+          "value": "dosa batter natural stone cold press fermented",
+          "rows": [
+            324,
+            325,
+            417,
+            418,
+            419
+          ]
+        },
+        {
+          "value": "kalipatti sapota dry flakes organic",
+          "rows": [
+            326,
+            441
+          ]
+        },
+        {
+          "value": "kalipatti sapota milkshake sweetner powder organic",
+          "rows": [
+            327,
+            442
+          ]
+        },
+        {
+          "value": "desi red peanut natural",
+          "rows": [
+            331,
+            332
+          ]
+        },
+        {
+          "value": "payari mango natural from devgad d",
+          "rows": [
+            336,
+            337
+          ]
+        },
+        {
+          "value": "lalbar mangoes natural",
+          "rows": [
+            338,
+            339,
+            340
+          ]
+        },
+        {
+          "value": "sambhar cucumber natural",
+          "rows": [
+            345,
+            346
+          ]
+        },
+        {
+          "value": "idli rice ponmani gundu natural",
+          "rows": [
+            347,
+            348,
+            349
+          ]
+        },
+        {
+          "value": "cashew devgad traditional chulha used",
+          "rows": [
+            350,
+            455
+          ]
+        },
+        {
+          "value": "foxtail millet kangni natural",
+          "rows": [
+            354,
+            355
+          ]
+        },
+        {
+          "value": "a2 masala paneer traditionally made",
+          "rows": [
+            356,
+            357,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488
+          ]
+        },
+        {
+          "value": "pesarattu or moong dosa batter natural stone cold press",
+          "rows": [
+            358,
+            359
+          ]
+        },
+        {
+          "value": "idli batter natural stone cold press fermented",
+          "rows": [
+            363,
+            364
+          ]
+        },
+        {
+          "value": "jardalu mango natural from bhagalpur",
+          "rows": [
+            365,
+            366,
+            367,
+            368
+          ]
+        },
+        {
+          "value": "desi khand raw sugar natural",
+          "rows": [
+            371,
+            372
+          ]
+        },
+        {
+          "value": "horse g natural",
+          "rows": [
+            373,
+            374
+          ]
+        },
+        {
+          "value": "urad dal black g all varieties",
+          "rows": [
+            375,
+            376
+          ]
+        },
+        {
+          "value": "proso millet chena natural",
+          "rows": [
+            378,
+            438
+          ]
+        },
+        {
+          "value": "aam papad amawat chatpata homemade",
+          "rows": [
+            383,
+            384,
+            468,
+            469
+          ]
+        },
+        {
+          "value": "plum natural",
+          "rows": [
+            385,
+            386
+          ]
+        },
+        {
+          "value": "curry leaf idli podi natural",
+          "rows": [
+            388,
+            389
+          ]
+        },
+        {
+          "value": "green chana natural",
+          "rows": [
+            391,
+            429
+          ]
+        },
+        {
+          "value": "sipiya mangoes natural",
+          "rows": [
+            398,
+            399,
+            408,
+            409
+          ]
+        },
+        {
+          "value": "amrapali mangoes smaller natural",
+          "rows": [
+            400,
+            401,
+            410,
+            411
+          ]
+        },
+        {
+          "value": "a2 milk paneer traditionally made",
+          "rows": [
+            402,
+            403,
+            404,
+            405,
+            406,
+            407
+          ]
+        },
+        {
+          "value": "mathura peda rs25 refund on glass jar return",
+          "rows": [
+            412,
+            413
+          ]
+        },
+        {
+          "value": "nakh naak pear fruit organic",
+          "rows": [
+            414,
+            415
+          ]
+        },
+        {
+          "value": "til sesame jaggery laddoo rs 30 refund on glass jar return",
+          "rows": [
+            416,
+            700,
+            701,
+            702
+          ]
+        },
+        {
+          "value": "sonam brown rice unpolished native",
+          "rows": [
+            420,
+            421,
+            422,
+            423
+          ]
+        },
+        {
+          "value": "toor arhar daal natural",
+          "rows": [
+            426,
+            427
+          ]
+        },
+        {
+          "value": "cowpea natural",
+          "rows": [
+            434,
+            435
+          ]
+        },
+        {
+          "value": "browntop millet markra natural",
+          "rows": [
+            437,
+            573
+          ]
+        },
+        {
+          "value": "agnihotra turmeric powder natural sun dried cold pressed",
+          "rows": [
+            443,
+            444,
+            445
+          ]
+        },
+        {
+          "value": "groundnut cake",
+          "rows": [
+            459,
+            460
+          ]
+        },
+        {
+          "value": "aam papad amawat sweet homemade",
+          "rows": [
+            461,
+            462
+          ]
+        },
+        {
+          "value": "wheat gehun godi sharbati natural",
+          "rows": [
+            463,
+            464,
+            465
+          ]
+        },
+        {
+          "value": "set a2 curd dahi refund on glass jar return",
+          "rows": [
+            466,
+            467
+          ]
+        },
+        {
+          "value": "langda from up natural 3 4 days to ripe",
+          "rows": [
+            470,
+            471,
+            472,
+            473
+          ]
+        },
+        {
+          "value": "urad daal all varieties",
+          "rows": [
+            476,
+            477,
+            478,
+            479
+          ]
+        },
+        {
+          "value": "chinnur rice aromatic long grain desi natural",
+          "rows": [
+            494,
+            495,
+            496
+          ]
+        },
+        {
+          "value": "jaggery lumps natural up",
+          "rows": [
+            497,
+            498,
+            589,
+            590
+          ]
+        },
+        {
+          "value": "wheat sona moti natural high in folic acid",
+          "rows": [
+            503,
+            504
+          ]
+        },
+        {
+          "value": "red capsicum natural",
+          "rows": [
+            515,
+            516
+          ]
+        },
+        {
+          "value": "yellow capsicum natural",
+          "rows": [
+            517,
+            518
+          ]
+        },
+        {
+          "value": "sapota cricket ball",
+          "rows": [
+            523,
+            524
+          ]
+        },
+        {
+          "value": "royal delicious red apple natural from manali discounted",
+          "rows": [
+            533,
+            534,
+            535
+          ]
+        },
+        {
+          "value": "guava safeda white",
+          "rows": [
+            537,
+            538
+          ]
+        },
+        {
+          "value": "sambhar cucumber natural d",
+          "rows": [
+            540,
+            541
+          ]
+        },
+        {
+          "value": "jaggery granule candy size agnihotra homa organic",
+          "rows": [
+            545,
+            546,
+            580,
+            581
+          ]
+        },
+        {
+          "value": "raw tamarind इमल",
+          "rows": [
+            548,
+            549
+          ]
+        },
+        {
+          "value": "green grapes natural d",
+          "rows": [
+            552,
+            553
+          ]
+        },
+        {
+          "value": "regular paneer traditionally made",
+          "rows": [
+            556,
+            557,
+            558,
+            559,
+            560,
+            561
+          ]
+        },
+        {
+          "value": "palm jaggery liquid nolen jhola gud from west bengal",
+          "rows": [
+            562,
+            729
+          ]
+        },
+        {
+          "value": "sunflower oil wooden cold press",
+          "rows": [
+            565,
+            566,
+            567
+          ]
+        },
+        {
+          "value": "poha chura beaten rice red and white natural",
+          "rows": [
+            575,
+            576
+          ]
+        },
+        {
+          "value": "khova mawa dried milk a2 milk unsweetened",
+          "rows": [
+            583,
+            584,
+            585,
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        {
+          "value": "ragi natural",
+          "rows": [
+            587,
+            588
+          ]
+        },
+        {
+          "value": "bajra flour natural",
+          "rows": [
+            591,
+            592
+          ]
+        },
+        {
+          "value": "tisi flaxseed jaggery laddoo rs 30 refund on glass jar return",
+          "rows": [
+            596,
+            697,
+            698,
+            699
+          ]
+        },
+        {
+          "value": "big lemon gaja nimma natural",
+          "rows": [
+            598,
+            599
+          ]
+        },
+        {
+          "value": "manik chaman green grapes natural",
+          "rows": [
+            604,
+            605
+          ]
+        },
+        {
+          "value": "payari hapus mangoes natural from devgadh",
+          "rows": [
+            606,
+            607
+          ]
+        },
+        {
+          "value": "malda dudhia mango natural",
+          "rows": [
+            611,
+            612,
+            613
+          ]
+        },
+        {
+          "value": "desi mango candy malda mango chatpata",
+          "rows": [
+            615,
+            616,
+            617,
+            646,
+            647,
+            648
+          ]
+        },
+        {
+          "value": "sunaria athimadhuram mango natural",
+          "rows": [
+            618,
+            619
+          ]
+        },
+        {
+          "value": "आट atta wheat flour sriram natural low gluten",
+          "rows": [
+            620,
+            621,
+            622
+          ]
+        },
+        {
+          "value": "mango desi candy malda mango chatpata",
+          "rows": [
+            623,
+            624,
+            625
+          ]
+        },
+        {
+          "value": "malda bold size mango natural from up",
+          "rows": [
+            627,
+            628,
+            629,
+            630
+          ]
+        },
+        {
+          "value": "a2 paneer bit soft good for bhurji and paratha discounted",
+          "rows": [
+            631,
+            632,
+            633,
+            634,
+            635,
+            636
+          ]
+        },
+        {
+          "value": "sukul mango natural from bihar",
+          "rows": [
+            639,
+            640,
+            641,
+            642
+          ]
+        },
+        {
+          "value": "आट atta wheat flour mukut natural",
+          "rows": [
+            643,
+            644,
+            645
+          ]
+        },
+        {
+          "value": "sevai vermicelli wheat rice natural",
+          "rows": [
+            650,
+            651
+          ]
+        },
+        {
+          "value": "bamboo shoot pickle north style homemade made in mustard oil",
+          "rows": [
+            654,
+            696
+          ]
+        },
+        {
+          "value": "kanda from bihar seasonal",
+          "rows": [
+            655,
+            656
+          ]
+        },
+        {
+          "value": "banana whole bunch pre order till 24th night",
+          "rows": [
+            666,
+            667
+          ]
+        },
+        {
+          "value": "golden delicious apple",
+          "rows": [
+            668,
+            669
+          ]
+        },
+        {
+          "value": "sukul mango pickle north style homemade made in mustard oil",
+          "rows": [
+            670,
+            695
+          ]
+        },
+        {
+          "value": "desi long beans bihari variety natural",
+          "rows": [
+            679,
+            680
+          ]
+        },
+        {
+          "value": "chilled desi cow raw a2 milk milked within 5 12 hrs",
+          "rows": [
+            685,
+            686
+          ]
+        },
+        {
+          "value": "tilisi laddoos black til sesame and tisi flaxseed rs 30 refund glass jar return",
+          "rows": [
+            687,
+            688,
+            689,
+            692,
+            693,
+            694
+          ]
+        },
+        {
+          "value": "palm jaggery paste patali gud from west bengal",
+          "rows": [
+            703,
+            730
+          ]
+        },
+        {
+          "value": "millet noodles with masala",
+          "rows": [
+            705,
+            706,
+            707,
+            708
+          ]
+        },
+        {
+          "value": "millet pasta with masala",
+          "rows": [
+            711,
+            712,
+            713,
+            714
+          ]
+        },
+        {
+          "value": "black til sesame jaggery laddoo rs 30 refund on glass jar return",
+          "rows": [
+            715,
+            716,
+            717,
+            718
+          ]
+        },
+        {
+          "value": "desi red peanut natural copy",
+          "rows": [
+            720,
+            721
+          ]
+        },
+        {
+          "value": "jaggery powder from merath",
+          "rows": [
+            726,
+            727
+          ]
+        },
+        {
+          "value": "millet vermicelli shavige",
+          "rows": [
+            733,
+            734,
+            735,
+            736
+          ]
+        },
+        {
+          "value": "manikchaman green grapes natural",
+          "rows": [
+            746,
+            756,
+            757
+          ]
+        },
+        {
+          "value": "flame grapes seedless zero residue tue fri",
+          "rows": [
+            749,
+            750,
+            751
+          ]
+        },
+        {
+          "value": "urad vada batter natural stone cold press fermented",
+          "rows": [
+            760,
+            761,
+            762
+          ]
+        },
+        {
+          "value": "rasalu 390 rs 5000g",
+          "rows": [
+            777,
+            778
+          ]
+        },
+        {
+          "value": "coco delights idli dosa batter with raw coconut",
+          "rows": [
+            779,
+            780
+          ]
+        },
+        {
+          "value": "sidr honey premium",
+          "rows": [
+            782,
+            783,
+            784
+          ]
+        },
+        {
+          "value": "buffalo milk paneer traditional",
+          "rows": [
+            794,
+            795,
+            796,
+            797,
+            798
+          ]
+        },
+        {
+          "value": "buffalo fresh a2 milk भ स क द ध",
+          "rows": [
+            803,
+            804
+          ]
+        },
+        {
+          "value": "chilled buffalo a2 milk भ स क द ध milked within 5 12 hrs",
+          "rows": [
+            805,
+            806
+          ]
+        }
+      ],
+      "duplicateNamePackageBrand": [
+        {
+          "value": "flours millet millets natural unpolished|{\"dimension\":\"mass\",\"amount\":500}|Not Used Brand",
+          "rows": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "value": "millets|{\"dimension\":\"mass\",\"amount\":500}|Not Used Brand",
+          "rows": [
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "value": "flame grapes residue seedless zero|{\"dimension\":\"mass\",\"amount\":1000}|Not Used Brand",
+          "rows": [
+            37,
+            593
+          ]
+        },
+        {
+          "value": "flame grapes residue seedless zero|{\"dimension\":\"mass\",\"amount\":2000}|Not Used Brand",
+          "rows": [
+            39,
+            594
+          ]
+        },
+        {
+          "value": "chana daal natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            57,
+            428
+          ]
+        },
+        {
+          "value": "bucket desi jaggery native natural sugarcane|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            100,
+            439,
+            440
+          ]
+        },
+        {
+          "value": "2 based cow deep desi diya inch panchagavya|{\"dimension\":\"piece\",\"amount\":24}|Not Used Brand",
+          "rows": [
+            111,
+            113
+          ]
+        },
+        {
+          "value": "agnihotra homa jaggery organic powder|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            135,
+            577
+          ]
+        },
+        {
+          "value": "agnihotra granules homa jaggery organic|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            136,
+            764
+          ]
+        },
+        {
+          "value": "dried freshly jayfal natural nutmeg sun|{\"dimension\":\"mass\",\"amount\":50}|Sudh Desi",
+          "rows": [
+            166,
+            480
+          ]
+        },
+        {
+          "value": "black chana desi natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            228,
+            430
+          ]
+        },
+        {
+          "value": "alasande bean black cowpea eye kalu natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            229,
+            230
+          ]
+        },
+        {
+          "value": "cumin jeera seed ज र|{\"dimension\":\"mass\",\"amount\":100}|Sudh Desi",
+          "rows": [
+            235,
+            448
+          ]
+        },
+        {
+          "value": "fenugreek methi seed थ म|{\"dimension\":\"mass\",\"amount\":100}|Sudh Desi",
+          "rows": [
+            236,
+            453
+          ]
+        },
+        {
+          "value": "seed sesame til unpolished|{\"dimension\":\"mass\",\"amount\":100}|Sudh Desi",
+          "rows": [
+            237,
+            450,
+            719
+          ]
+        },
+        {
+          "value": "chana kabuli natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            238,
+            432
+          ]
+        },
+        {
+          "value": "chana flour natural roasted sattu|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            249,
+            489
+          ]
+        },
+        {
+          "value": "and bird coconut coir nest shell|{\"dimension\":\"piece\",\"amount\":1}|Sudh Desi",
+          "rows": [
+            256,
+            257,
+            258
+          ]
+        },
+        {
+          "value": "a2 bilona buttermilk masala method vedic|{\"dimension\":\"volume\",\"amount\":1000}|Not Used Brand",
+          "rows": [
+            274,
+            771,
+            773
+          ]
+        },
+        {
+          "value": "a2 bilona buttermilk masala method vedic|{\"dimension\":\"volume\",\"amount\":500}|Not Used Brand",
+          "rows": [
+            275,
+            772,
+            774
+          ]
+        },
+        {
+          "value": "flame grapes kismis natural raisin|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            287,
+            457
+          ]
+        },
+        {
+          "value": "drumstick leaves moringa natural powder powder|{\"dimension\":\"mass\",\"amount\":100}|Sudh Desi",
+          "rows": [
+            295,
+            475
+          ]
+        },
+        {
+          "value": "bhagalpur chura from katarni poha|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            306,
+            710
+          ]
+        },
+        {
+          "value": "daal masoor natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            310,
+            424
+          ]
+        },
+        {
+          "value": "batter cold dosa fermented natural press stone|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            324,
+            417
+          ]
+        },
+        {
+          "value": "batter cold dosa fermented natural press stone|{\"dimension\":\"mass\",\"amount\":750}|Sudh Desi",
+          "rows": [
+            325,
+            418
+          ]
+        },
+        {
+          "value": "dry flakes kalipatti organic sapota|{\"dimension\":\"mass\",\"amount\":100}|Sudh Desi",
+          "rows": [
+            326,
+            441
+          ]
+        },
+        {
+          "value": "cashew chulha devgad traditional used|{\"dimension\":\"mass\",\"amount\":100}|Not Used Brand",
+          "rows": [
+            350,
+            455
+          ]
+        },
+        {
+          "value": "g horse natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            373,
+            374
+          ]
+        },
+        {
+          "value": "all black dal g urad varieties|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            375,
+            376
+          ]
+        },
+        {
+          "value": "chena millet natural proso|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            378,
+            438
+          ]
+        },
+        {
+          "value": "chana green natural|{\"dimension\":\"mass\",\"amount\":250}|Sudh Desi",
+          "rows": [
+            391,
+            429
+          ]
+        },
+        {
+          "value": "mangoes natural sipiya|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            398,
+            408
+          ]
+        },
+        {
+          "value": "mangoes natural sipiya|{\"dimension\":\"mass\",\"amount\":2000}|Sudh Desi",
+          "rows": [
+            399,
+            409
+          ]
+        },
+        {
+          "value": "amrapali mangoes natural smaller|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            400,
+            410
+          ]
+        },
+        {
+          "value": "amrapali mangoes natural smaller|{\"dimension\":\"mass\",\"amount\":2000}|Sudh Desi",
+          "rows": [
+            401,
+            411
+          ]
+        },
+        {
+          "value": "glass jar mathura on peda refund return rs25|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            412,
+            413
+          ]
+        },
+        {
+          "value": "30 glass jaggery jar laddoo on refund return rs sesame til|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            416,
+            700,
+            701
+          ]
+        },
+        {
+          "value": "browntop markra millet natural|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            437,
+            573
+          ]
+        },
+        {
+          "value": "all daal urad varieties|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            476,
+            477,
+            478,
+            479
+          ]
+        },
+        {
+          "value": "jaggery lumps natural up|{\"dimension\":\"mass\",\"amount\":500}|Not Used Brand",
+          "rows": [
+            497,
+            498,
+            589,
+            590
+          ]
+        },
+        {
+          "value": "agnihotra candy granule homa jaggery organic size|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            545,
+            580
+          ]
+        },
+        {
+          "value": "agnihotra candy granule homa jaggery organic size|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            546,
+            581
+          ]
+        },
+        {
+          "value": "bengal from gud jaggery jhola liquid nolen palm west|{\"dimension\":\"piece\",\"amount\":1}|Sudh Desi",
+          "rows": [
+            562,
+            729
+          ]
+        },
+        {
+          "value": "and beaten chura natural poha red rice white|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            575,
+            576
+          ]
+        },
+        {
+          "value": "a2 dried khova mawa milk milk unsweetened|{\"dimension\":\"mass\",\"amount\":250}|Sudh Desi",
+          "rows": [
+            583,
+            662
+          ]
+        },
+        {
+          "value": "a2 dried khova mawa milk milk unsweetened|{\"dimension\":\"mass\",\"amount\":500}|Sudh Desi",
+          "rows": [
+            584,
+            663
+          ]
+        },
+        {
+          "value": "a2 dried khova mawa milk milk unsweetened|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            585,
+            664
+          ]
+        },
+        {
+          "value": "30 flaxseed glass jaggery jar laddoo on refund return rs tisi|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            596,
+            697,
+            698
+          ]
+        },
+        {
+          "value": "candy chatpata desi malda mango mango|{\"dimension\":\"piece\",\"amount\":2}|Sudh Desi",
+          "rows": [
+            615,
+            623,
+            646
+          ]
+        },
+        {
+          "value": "candy chatpata desi malda mango mango|{\"dimension\":\"piece\",\"amount\":5}|Sudh Desi",
+          "rows": [
+            616,
+            617,
+            624,
+            625,
+            647,
+            648
+          ]
+        },
+        {
+          "value": "natural rice sevai vermicelli wheat|{\"dimension\":\"mass\",\"amount\":500}|Not Used Brand",
+          "rows": [
+            650,
+            651
+          ]
+        },
+        {
+          "value": "24th banana bunch night order pre till whole|{\"dimension\":\"piece\",\"amount\":1}|Sudh Desi",
+          "rows": [
+            666,
+            667
+          ]
+        },
+        {
+          "value": "30 and black flaxseed glass jar laddoos refund return rs sesame til tilisi tisi|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            687,
+            688,
+            692,
+            693
+          ]
+        },
+        {
+          "value": "30 and black flaxseed glass jar laddoos refund return rs sesame til tilisi tisi|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            689,
+            694
+          ]
+        },
+        {
+          "value": "bengal from gud jaggery palm paste patali west|{\"dimension\":\"mass\",\"amount\":700}|Sudh Desi",
+          "rows": [
+            703,
+            730
+          ]
+        },
+        {
+          "value": "masala millet noodles with|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            705,
+            706,
+            707,
+            708
+          ]
+        },
+        {
+          "value": "masala millet pasta with|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            711,
+            712,
+            713,
+            714
+          ]
+        },
+        {
+          "value": "30 black glass jaggery jar laddoo on refund return rs sesame til|{\"dimension\":\"mass\",\"amount\":200}|Sudh Desi",
+          "rows": [
+            715,
+            716,
+            717
+          ]
+        },
+        {
+          "value": "millet shavige vermicelli|{\"dimension\":\"mass\",\"amount\":180}|Sudh Desi",
+          "rows": [
+            733,
+            734,
+            735,
+            736
+          ]
+        },
+        {
+          "value": "grapes green manikchaman natural|{\"dimension\":\"mass\",\"amount\":2000}|Not Used Brand",
+          "rows": [
+            746,
+            757
+          ]
+        },
+        {
+          "value": "batter coco coconut delights dosa idli raw with|{\"dimension\":\"mass\",\"amount\":1000}|Sudh Desi",
+          "rows": [
+            779,
+            780
+          ]
+        }
+      ]
+    },
+    {
+      "sha256": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87",
+      "format": "xlsx",
+      "sheets": [
+        "Product Orders"
+      ],
+      "selectedSheet": "Product Orders",
+      "range": "A1:J10",
+      "dataRows": 9,
+      "emptyRows": 0,
+      "headerRow": 1,
+      "columns": [
+        {
+          "column": "A",
+          "header": "Product name",
+          "missing": 0,
+          "types": {
+            "s": 9,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 9
+        },
+        {
+          "column": "B",
+          "header": "Product Category",
+          "missing": 0,
+          "types": {
+            "s": 9,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 4
+        },
+        {
+          "column": "C",
+          "header": "Ordered Quantity",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 5
+        },
+        {
+          "column": "D",
+          "header": "Delivered Qnty",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 5
+        },
+        {
+          "column": "E",
+          "header": "Unit",
+          "missing": 0,
+          "types": {
+            "s": 9,
+            "n": 0,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 3
+        },
+        {
+          "column": "F",
+          "header": "Cost Price",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 8
+        },
+        {
+          "column": "G",
+          "header": "Pack Size",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 3
+        },
+        {
+          "column": "H",
+          "header": "Count of Pack",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 6
+        },
+        {
+          "column": "I",
+          "header": "Sale Price",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 6
+        },
+        {
+          "column": "J",
+          "header": "MRP",
+          "missing": 0,
+          "types": {
+            "s": 0,
+            "n": 9,
+            "e": 0,
+            "b": 0
+          },
+          "unique": 7
+        }
+      ],
+      "units": [
+        "Piece",
+        "Bundle",
+        "kg"
+      ],
+      "formulas": [
+        {
+          "address": "H2",
+          "formula": "D2/G2",
+          "cachedValue": 4
+        },
+        {
+          "address": "H3",
+          "formula": "D3/G3",
+          "cachedValue": 45
+        },
+        {
+          "address": "H4",
+          "formula": "D4/G4",
+          "cachedValue": 8
+        },
+        {
+          "address": "H5",
+          "formula": "D5/G5",
+          "cachedValue": 2
+        },
+        {
+          "address": "H6",
+          "formula": "D6/G6",
+          "cachedValue": 2
+        },
+        {
+          "address": "H7",
+          "formula": "D7/G7",
+          "cachedValue": 4
+        },
+        {
+          "address": "H8",
+          "formula": "D8/G8",
+          "cachedValue": 5
+        },
+        {
+          "address": "H9",
+          "formula": "D9/G9",
+          "cachedValue": 3
+        },
+        {
+          "address": "H10",
+          "formula": "D10/G10",
+          "cachedValue": 8
+        }
+      ],
+      "duplicateProductIds": [],
+      "duplicateSkus": [],
+      "duplicateNames": [],
+      "duplicateNamePackageBrand": [],
+      "rows": [
+        {
+          "row": 2,
+          "sheet": "Product Orders",
+          "name": "Cauliflower, 1 pc",
+          "values": {
+            "name": "Cauliflower, 1 pc",
+            "sale": 55,
+            "mrp": 55,
+            "delivered": 4,
+            "size": 1,
+            "unit": "Piece",
+            "category": "Vegetables",
+            "packs": 4
+          },
+          "raw": {
+            "Product name": "Cauliflower, 1 pc",
+            "Product Category": "Vegetables",
+            "Ordered Quantity": 4,
+            "Delivered Qnty": 4,
+            "Unit": "Piece",
+            "Cost Price": 38,
+            "Pack Size": 1,
+            "Count of Pack": 4,
+            "Sale Price": 55,
+            "MRP": 55
+          }
+        },
+        {
+          "row": 3,
+          "sheet": "Product Orders",
+          "name": "Palak",
+          "values": {
+            "name": "Palak",
+            "sale": 29,
+            "mrp": 30,
+            "delivered": 45,
+            "size": 1,
+            "unit": "Bundle",
+            "category": "Leafy Vegetables",
+            "packs": 45
+          },
+          "raw": {
+            "Product name": "Palak",
+            "Product Category": "Leafy Vegetables",
+            "Ordered Quantity": 50,
+            "Delivered Qnty": 45,
+            "Unit": "Bundle",
+            "Cost Price": 25,
+            "Pack Size": 1,
+            "Count of Pack": 45,
+            "Sale Price": 29,
+            "MRP": 30
+          }
+        },
+        {
+          "row": 4,
+          "sheet": "Product Orders",
+          "name": "Yellow Capsicum",
+          "values": {
+            "name": "Yellow Capsicum",
+            "sale": 55,
+            "mrp": 55,
+            "delivered": 2,
+            "size": 0.25,
+            "unit": "kg",
+            "category": "Vegetables",
+            "packs": 8
+          },
+          "raw": {
+            "Product name": "Yellow Capsicum",
+            "Product Category": "Vegetables",
+            "Ordered Quantity": 2,
+            "Delivered Qnty": 2,
+            "Unit": "kg",
+            "Cost Price": 150,
+            "Pack Size": 0.25,
+            "Count of Pack": 8,
+            "Sale Price": 55,
+            "MRP": 55
+          }
+        },
+        {
+          "row": 5,
+          "sheet": "Product Orders",
+          "name": "Lettuce Green",
+          "values": {
+            "name": "Lettuce Green",
+            "sale": 45,
+            "mrp": 45,
+            "delivered": 2,
+            "size": 1,
+            "unit": "Bundle",
+            "category": "Salads",
+            "packs": 2
+          },
+          "raw": {
+            "Product name": "Lettuce Green",
+            "Product Category": "Salads",
+            "Ordered Quantity": 2,
+            "Delivered Qnty": 2,
+            "Unit": "Bundle",
+            "Cost Price": 33,
+            "Pack Size": 1,
+            "Count of Pack": 2,
+            "Sale Price": 45,
+            "MRP": 45
+          }
+        },
+        {
+          "row": 6,
+          "sheet": "Product Orders",
+          "name": "Mint Leaves",
+          "values": {
+            "name": "Mint Leaves",
+            "sale": 35,
+            "mrp": 35,
+            "delivered": 2,
+            "size": 1,
+            "unit": "Bundle",
+            "category": "Leafy Vegetables",
+            "packs": 2
+          },
+          "raw": {
+            "Product name": "Mint Leaves",
+            "Product Category": "Leafy Vegetables",
+            "Ordered Quantity": 2,
+            "Delivered Qnty": 2,
+            "Unit": "Bundle",
+            "Cost Price": 23,
+            "Pack Size": 1,
+            "Count of Pack": 2,
+            "Sale Price": 35,
+            "MRP": 35
+          }
+        },
+        {
+          "row": 7,
+          "sheet": "Product Orders",
+          "name": "Raw Banana",
+          "values": {
+            "name": "Raw Banana",
+            "sale": 21,
+            "mrp": 25,
+            "delivered": 4,
+            "size": 1,
+            "unit": "Piece",
+            "category": "Vegetables",
+            "packs": 4
+          },
+          "raw": {
+            "Product name": "Raw Banana",
+            "Product Category": "Vegetables",
+            "Ordered Quantity": 5,
+            "Delivered Qnty": 4,
+            "Unit": "Piece",
+            "Cost Price": 16,
+            "Pack Size": 1,
+            "Count of Pack": 4,
+            "Sale Price": 21,
+            "MRP": 25
+          }
+        },
+        {
+          "row": 8,
+          "sheet": "Product Orders",
+          "name": "Papaya",
+          "values": {
+            "name": "Papaya",
+            "sale": 55,
+            "mrp": 55,
+            "delivered": 5,
+            "size": 1,
+            "unit": "kg",
+            "category": "Fruits",
+            "packs": 5
+          },
+          "raw": {
+            "Product name": "Papaya",
+            "Product Category": "Fruits",
+            "Ordered Quantity": 5,
+            "Delivered Qnty": 5,
+            "Unit": "kg",
+            "Cost Price": 45,
+            "Pack Size": 1,
+            "Count of Pack": 5,
+            "Sale Price": 55,
+            "MRP": 55
+          }
+        },
+        {
+          "row": 9,
+          "sheet": "Product Orders",
+          "name": "Beetroot Ooty",
+          "values": {
+            "name": "Beetroot Ooty",
+            "sale": 59,
+            "mrp": 60,
+            "delivered": 1.5,
+            "size": 0.5,
+            "unit": "kg",
+            "category": "Vegetables",
+            "packs": 3
+          },
+          "raw": {
+            "Product name": "Beetroot Ooty",
+            "Product Category": "Vegetables",
+            "Ordered Quantity": 1.5,
+            "Delivered Qnty": 1.5,
+            "Unit": "kg",
+            "Cost Price": 90,
+            "Pack Size": 0.5,
+            "Count of Pack": 3,
+            "Sale Price": 59,
+            "MRP": 60
+          }
+        },
+        {
+          "row": 10,
+          "sheet": "Product Orders",
+          "name": "Rose Apple",
+          "values": {
+            "name": "Rose Apple",
+            "sale": 45,
+            "mrp": 50,
+            "delivered": 2,
+            "size": 0.25,
+            "unit": "kg",
+            "category": "Fruits",
+            "packs": 8
+          },
+          "raw": {
+            "Product name": "Rose Apple",
+            "Product Category": "Fruits",
+            "Ordered Quantity": 2,
+            "Delivered Qnty": 2,
+            "Unit": "kg",
+            "Cost Price": 150,
+            "Pack Size": 0.25,
+            "Count of Pack": 8,
+            "Sale Price": 45,
+            "MRP": 50
+          }
+        }
+      ]
+    }
+  ],
+  "catalogueIssues": [
+    {
+      "Catalogue row": 520,
+      "Product": "Button Mushroom (weekly)",
+      "Issue": "Existing MRP lower than Sale Price"
+    },
+    {
+      "Catalogue row": 776,
+      "Product": "Bangar Kaddi Rice Flour - Natural",
+      "Issue": "Existing MRP lower than Sale Price"
+    },
+    {
+      "Catalogue row": 795,
+      "Product": "Buffalo Milk Paneer -Traditional ",
+      "Issue": "Unrecognized or missing package size/unit"
+    }
+  ],
+  "relevant": [
+    {
+      "farmer": "Cauliflower, 1 pc",
+      "row": 2,
+      "package": {
+        "dimension": "piece",
+        "amount": 1
+      },
+      "catalogueCandidates": []
+    },
+    {
+      "farmer": "Palak",
+      "row": 3,
+      "package": {
+        "dimension": "bundle",
+        "amount": 1
+      },
+      "catalogueCandidates": [
+        {
+          "row": 89,
+          "name": "Palak / Spinach - Natural",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Veggies & Fruits",
+          "subcategory": "Leafy Vegetables"
+        }
+      ]
+    },
+    {
+      "farmer": "Yellow Capsicum",
+      "row": 4,
+      "package": {
+        "dimension": "mass",
+        "amount": 250
+      },
+      "catalogueCandidates": [
+        {
+          "row": 515,
+          "name": "Red Capsicum - Natural",
+          "quantity": 250,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Salads"
+        },
+        {
+          "row": 516,
+          "name": "Red Capsicum - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Salads"
+        },
+        {
+          "row": 517,
+          "name": "Yellow Capsicum - Natural ",
+          "quantity": 250,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Salads"
+        },
+        {
+          "row": 518,
+          "name": "Yellow Capsicum - Natural ",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Salads"
+        },
+        {
+          "row": 551,
+          "name": "Yellow Whole Moong (Desi) - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Grains-Pulses"
+        }
+      ]
+    },
+    {
+      "farmer": "Lettuce Green",
+      "row": 5,
+      "package": {
+        "dimension": "bundle",
+        "amount": 1
+      },
+      "catalogueCandidates": [
+        {
+          "row": 70,
+          "name": "Green Moong Split (with Skin) - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Grains-Pulses"
+        },
+        {
+          "row": 103,
+          "name": "Desi Green Moong - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Grains-Pulses"
+        },
+        {
+          "row": 301,
+          "name": "Green chana (with skin) - Natural",
+          "quantity": 200,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 312,
+          "name": "Green Grapes - Natural",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 313,
+          "name": "Green Grapes - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 314,
+          "name": "Thompson Green Grapes - Natural",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 391,
+          "name": "Green Chana - Natural",
+          "quantity": 250,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Grains-Pulses"
+        },
+        {
+          "row": 429,
+          "name": "Green Chana - Natural.",
+          "quantity": 250,
+          "unit": "gm",
+          "category": "Tvarit (त्वरित)-Express 44 Mins Delivery",
+          "subcategory": "Dry Groceries - Tvarit"
+        },
+        {
+          "row": 552,
+          "name": "Green Grapes - Natural d",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 553,
+          "name": "Green Grapes - Natural d",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 568,
+          "name": "Chana Green Leaf/Saag - Natural.",
+          "quantity": 200,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 604,
+          "name": "Manik Chaman Green Grapes - Natural",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 605,
+          "name": "Manik Chaman Green Grapes - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 682,
+          "name": "Khesari Leaf/Saag (Indian Pea Green) - Natural",
+          "quantity": 200,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 743,
+          "name": "Sonaka Green Grapes",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 745,
+          "name": "Sonaka Green Grapes (Weekly)",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 746,
+          "name": "Manikchaman Green Grapes - Natural.",
+          "quantity": 2,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 756,
+          "name": "Manikchaman Green Grapes - Natural",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 757,
+          "name": "Manikchaman Green Grapes - Natural",
+          "quantity": 2,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 787,
+          "name": "Green Chilli Pickle (North Style) - (Made in Mustard Oil)",
+          "quantity": 150,
+          "unit": "gm",
+          "category": "Ready to Eat",
+          "subcategory": "Pickles"
+        }
+      ]
+    },
+    {
+      "farmer": "Mint Leaves",
+      "row": 6,
+      "package": {
+        "dimension": "bundle",
+        "amount": 1
+      },
+      "catalogueCandidates": [
+        {
+          "row": 122,
+          "name": "Tender Coriander Leaves - Natural",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 192,
+          "name": "Rocket/Arugula Leaves - (Day After Delivery)",
+          "quantity": 200,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 195,
+          "name": "Gongura Leaves - Natural (Tue-Fri)",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 255,
+          "name": "Drumsticks Leaves (Moringa) - Natural",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 295,
+          "name": "Moringa Powder/Drumstick leaves powder - Natural",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Flours"
+        },
+        {
+          "row": 296,
+          "name": "Moringa Powder/Drumstick leaves powder - Natural",
+          "quantity": 200,
+          "unit": "gm",
+          "category": "Groceries",
+          "subcategory": "Flours"
+        },
+        {
+          "row": 343,
+          "name": "Rosemary/Gulmehendi Leaves - Natural .",
+          "quantity": 25,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 387,
+          "name": "Fresh Mehandi Leaves / Henna / Heena",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Personal Care",
+          "subcategory": "Personal Care"
+        },
+        {
+          "row": 475,
+          "name": "Moringa Powder/Drumstick leaves powder - Natural.",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Ready to Eat",
+          "subcategory": "Ready to Eat"
+        },
+        {
+          "row": 521,
+          "name": "Azwain/Dodda Patra (Orageno) Leaves - Natural",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 653,
+          "name": "Mango Leaves (Puja) (OFFER 1 rs)",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 747,
+          "name": "Azwain/Dodda Patra (Orageno) Leaves - Natural (Weekly)",
+          "quantity": 1,
+          "unit": "Bundle",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 786,
+          "name": "Coconut Hair Oil with Rosemary, Brahmi & Curry Leaves",
+          "quantity": 1,
+          "unit": "ml",
+          "category": "Personal Care",
+          "subcategory": "Personal Care"
+        }
+      ]
+    },
+    {
+      "farmer": "Raw Banana",
+      "row": 7,
+      "package": {
+        "dimension": "piece",
+        "amount": 1
+      },
+      "catalogueCandidates": [
+        {
+          "row": 94,
+          "name": "Banana Flower",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Veggies & Fruits",
+          "subcategory": "Vegetables"
+        },
+        {
+          "row": 104,
+          "name": "Karpooravalli Banana - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Fruits"
+        },
+        {
+          "row": 294,
+          "name": "Karpooravalli Banana Stem",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 396,
+          "name": "Nendran Banana - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 527,
+          "name": "Raw Banana (For Curry) - Natural",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Veggies & Fruits",
+          "subcategory": "Vegetables"
+        },
+        {
+          "row": 666,
+          "name": "Banana Whole Bunch (Pre-Order till 24th night)",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Chhath Puja",
+          "subcategory": "Chhath Puja"
+        },
+        {
+          "row": 667,
+          "name": "Banana Whole Bunch (Pre-Order till 24th night)",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Chhath Puja",
+          "subcategory": "Chhath Puja"
+        }
+      ]
+    },
+    {
+      "farmer": "Papaya",
+      "row": 8,
+      "package": {
+        "dimension": "mass",
+        "amount": 1000
+      },
+      "catalogueCandidates": [
+        {
+          "row": 522,
+          "name": "Papaya",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Veggies & Fruits",
+          "subcategory": "Fruits"
+        }
+      ]
+    },
+    {
+      "farmer": "Beetroot Ooty",
+      "row": 9,
+      "package": {
+        "dimension": "mass",
+        "amount": 500
+      },
+      "catalogueCandidates": [
+        {
+          "row": 282,
+          "name": "Snack Cucumber - Natural (From Ooty)",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 283,
+          "name": "Snack Cucumber - Natural (From Ooty)",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 673,
+          "name": "Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return)",
+          "quantity": 250,
+          "unit": "ml",
+          "category": "Ready to Eat",
+          "subcategory": "Drinks"
+        },
+        {
+          "row": 678,
+          "name": "Subscribe Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return)",
+          "quantity": 250,
+          "unit": "ml",
+          "category": "Ready to Eat",
+          "subcategory": "Drinks"
+        }
+      ]
+    },
+    {
+      "farmer": "Rose Apple",
+      "row": 10,
+      "package": {
+        "dimension": "mass",
+        "amount": 250
+      },
+      "catalogueCandidates": [
+        {
+          "row": 68,
+          "name": "Rose Apple/Panneer - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Fruits"
+        },
+        {
+          "row": 69,
+          "name": "Rose Apple/Panneer - Natural",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Veggies & Fruits",
+          "subcategory": "Fruits"
+        },
+        {
+          "row": 77,
+          "name": "Water Apple - Natural",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Veggies & Fruits",
+          "subcategory": "Fruits"
+        },
+        {
+          "row": 218,
+          "name": "Olive Rose Handmade Soap- For a Luxurious and Relaxing Bath",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 219,
+          "name": "Almond Rose Handmade Soap- Pure Elixir of Youth from Nature",
+          "quantity": 100,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 533,
+          "name": "Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED)",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 534,
+          "name": "Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED)",
+          "quantity": 2,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 535,
+          "name": "Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED)",
+          "quantity": 5,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 659,
+          "name": "Kinnaur Apple - Natural (From Kashmir)",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 668,
+          "name": "Golden Delicious Apple ",
+          "quantity": 500,
+          "unit": "gm",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 669,
+          "name": "Golden Delicious Apple ",
+          "quantity": 1,
+          "unit": "kg",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        },
+        {
+          "row": 731,
+          "name": "Chalta Fruit (Elephant Apple) - From West Bengal",
+          "quantity": 1,
+          "unit": "Piece",
+          "category": "Not Used",
+          "subcategory": "Not Used"
+        }
+      ]
+    }
+  ]
+}

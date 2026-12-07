@@ -1,0 +1,63 @@
+{
+  "totalProcessedRecords": 9,
+  "matchedRecords": 4,
+  "ambiguousRecords": 1,
+  "unmatchedRecords": 4,
+  "invalidRecords": 0,
+  "exactMatches": 4,
+  "identifierMatches": 0,
+  "fuzzyMatches": 0,
+  "updatedCatalogueRows": 4,
+  "plannedCatalogueRows": 4,
+  "dryRun": false,
+  "thresholds": {
+    "automatic": 0.92,
+    "review": 0.65,
+    "margin": 0.08
+  },
+  "inputs": {
+    "products": {
+      "path": "/home/cell/probe/assigns/product-sync/XL/Product Details XL.xls",
+      "format": "xlsx",
+      "sheet": "Products",
+      "records": 814,
+      "emptyRows": 3,
+      "sha256": "d64c1f3e4852119968ab7f14498a76d355ac279852916fce42055469f24a9880"
+    },
+    "farmer": {
+      "path": "/home/cell/probe/assigns/product-sync/XL/Farmer Extract XL.xls",
+      "format": "xlsx",
+      "sheet": "Product Orders",
+      "emptyRows": 0,
+      "sha256": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87"
+    }
+  },
+  "verification": {
+    "checkedCells": 11439,
+    "changedCells": [
+      "Products!G89",
+      "Products!E517",
+      "Products!F517",
+      "Products!G517",
+      "Products!G522",
+      "Products!E527",
+      "Products!G527"
+    ],
+    "unchangedArchiveParts": 10
+  },
+  "warnings": [
+    "Stock is incremented by Delivered Quantity, not Count of Pack. Confirm the stock business unit before operational use.",
+    "No persistent delivery ledger is kept. Reprocessing deliveries against an updated catalogue can double-count stock.",
+    "3 existing catalogue validation issues are listed in invalid_records.xlsx; unrelated rows are preserved.",
+    "No delivery line ID column found; repeated deliveries to one catalogue row are withheld.",
+    "10 duplicate catalogue product ID occurrences; identifiers are never assumed unique."
+  ],
+  "outputPaths": [
+    "/home/cell/probe/assigns/product-sync/output/unmatched_products.xlsx",
+    "/home/cell/probe/assigns/product-sync/output/ambiguous_matches.xlsx",
+    "/home/cell/probe/assigns/product-sync/output/invalid_records.xlsx",
+    "/home/cell/probe/assigns/product-sync/output/update_report.xlsx",
+    "/home/cell/probe/assigns/product-sync/output/updated_products.xlsx",
+    "/home/cell/probe/assigns/product-sync/output/summary.json"
+  ]
+}
